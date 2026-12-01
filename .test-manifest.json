@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "generated_utc": "2026-12-01T19:25Z",
+  "verdict": "tests",
+  "tests": {
+    "tests/test_dry_check.py": "unreviewed",
+    "tests/test_killgate_negative.py": "unreviewed",
+    "tools/test_manifest_gate.py": "unreviewed"
+  }
+}
